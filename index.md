@@ -6,7 +6,7 @@
  
 I love Death Stranding.
 
-![Death Stranding](./ucsd.jpg)
+![Death Stranding](./DeathStranding.jpg)
 
 [GitHub](https://github.com)
 [About Me](./about.html)
