@@ -4,8 +4,8 @@
 - Memory management
 - Shell
 - Git Hub
--
-I love Death Stranding.
+
+I love **Death Stranding**.
 ***
 ![Death Stranding](./DeathStranding.jpg)
 ***
